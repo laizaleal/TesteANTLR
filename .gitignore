@@ -1,0 +1,6 @@
+bin/
+out/
+*.class
+*.tokens
+*.interp
+*.log
